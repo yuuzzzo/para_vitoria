@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para: Vitória</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400&display=swap');
+
+        :root {
+            --primary: black;
+            --secondary: purple;
+            --dark: #333;
+            --light: #fff9fb;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--dark);
+            background-color: var(--light);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(45deg, var(--primary), var(--secondary));
+            color: white;
+            text-align: center;
+            padding: 5rem 1rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            font-weight: 300;
+            margin-bottom: 2rem;
+        }
+
+        .heart {
+            color: #ff2e63;
+            font-size: 2rem;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.3);
+            }
+
+            100% {
+                transform: scale(1);
+            }
+        }
+
+        section {
+            padding: 4rem 1rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .photo-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+
+        .photo-gallery img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+
+        .photo-gallery img:hover {
+            transform: scale(1.03);
+        }
+
+        .timeline {
+            position: relative;
+            padding-left: 50px;
+            margin: 3rem 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 20px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, var(--primary), var(--secondary));
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 2rem;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -50px;
+            top: 5px;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: var(--primary);
+            border: 3px solid var(--secondary);
+        }
+
+        .future-section {
+            background: linear-gradient(45deg, #f8f9fa, #e9ecef);
+            text-align: center;
+        }
+
+        .future-cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .future-card {
+            background: white;
+            border-radius: 8px;
+            padding: 2rem;
+            width: 250px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+
+        .future-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .future-card i {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: var(--dark);
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            .future-cards {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <h1>Para: Vitória</h1>
+        <div class="subtitle"> <span class="heart">♥</span> 1 mês de namoro</div>
+    </header>
+
+    <section id="our-story">
+        <h2>O quanto você mudou minha vida</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <h3>Nossa primeira conversa</h3>
+                <p>Lembro até hoje da primeira vez que conversamos, você com seu jeito agressiva mas fofo e intimo ao
+                    mesmo tempo, seu olhar penetrante que é o que eu mais sou apaixonado, nossa conversa fluiu tão
+                    naturalmente que chega a ser bizarro, e quando percebi eu ja te amava por inteira</p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>O Primeiro Beijo</h3>
+                <p>Nosso primeiro beijo foi quando voltavamos da quermesse, se lembra?, estavamos voltando e voce
+                    segurou meu braço, eu sem entender nada kkkkkkkkk comecei a puxar assunto com você e você estava
+                    extremamente avontade comigo e isso me deixou feliz saber que voce se sente assim do meu lado, foi
+                    quando perguntei se você queria ficar e você aceitou e no nosso canto nós fizemos algo que
+                    despertaria em mim o sentimento de querer você só para mim e o foi seu beijo que trouxe isso...</p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>O Nosso Sim</h3>
+                <p>Tempo passou e eu cada dia mais apaixonado em você cada dia mais louco pra ter você só pra mim, mas
+                    não queria dar uma de emocionado, porém, também não gostava da ideia de saber que eu poderia perder
+                    você para alguem, foi quando deixei as paranoias de lado e no domingo dia 06/07 eu te pedi em namoro
+                    e você aceitou e por causa disso eu sou o homem mais feliz atualmente</p>
+            </div>
+        </div>
+
+        <div class="photo-gallery">
+            <!-- Inserir as fotos do casal aqui -->
+            <img src="img/Foto1-Vitoria.jpeg" alt="Nosso primeiro encontro">
+            <img src="img/Video1-Vitoria.gif" alt="Momentos especiais">
+            <img src="img/Foto2-Vitoria.jpeg" alt="Viagens juntos">
+        </div>
+    </section>
+
+    <section id="our-future" class="future-section">
+        <h2>Nosso Futuro</h2>
+        <p>Sobre isso aqui abaixo ja conversamos sobre tudo mas quero deixar registrado pra sempre lembrarmos oque mais
+            importa para nós dois</p>
+
+        <div class="future-cards">
+            <div class="future-card">
+                <i class="fas fa-home"></i>
+                <h3>Nosso Lar</h3>
+                <p>Sonhamos com nosso canto para morar juntos, ter nossa paz, sossego e tranquilidade financeira, e
+                    vamos conseguir!</p>
+            </div>
+
+            <div class="future-card">
+                <i class="fas fa-globe-americas"></i>
+                <h3>Nossas Aventuras</h3>
+                <p>Não comentamos sobre viagens mas eu sei que você gosta muito de paisagens e lugares novos, então como
+                    meta nossa vamos para lugares onde há paisagens lindas para voce admirar e tirar fotos e eu ficar
+                    olhando você sendo você admirando as paisagens</p>
+            </div>
+
+            <div class="future-card">
+                <i class="fas fa-heart"></i>
+                <h3>Nosso Crescimento</h3>
+                <p>E claro mas não menos importante, quero que com tudo que venha financeiramente também venha com saude
+                    e principalmente que fortaleça nosso amor sempre para que ninguem seja capaz de derruba-lo e
+                    continuarmos juntos até o dia em que nossos caixões se fecharem</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Eu te amo Vitória esse site foi feito por mim Yuri o seu marido</p>
+        <p>2025 by yuri <3 </p>
+    </footer>
+</body>
+
+</html>
